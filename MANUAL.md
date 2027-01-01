@@ -2,7 +2,7 @@
 
 # Manual de WinGram
 
-Versión 2.6. También está en PDF en [Releases](../../releases/latest).
+Versión 2.7. También está en PDF en [Releases](../../releases/latest).
 
 <p>WinGram copia, descarga y sube archivos de canales y grupos de Telegram desde un PC con Windows. Es un programa no oficial que usa la API de Telegram; no tiene relación con Telegram.</p>
 
@@ -13,7 +13,7 @@ Versión 2.6. También está en PDF en [Releases](../../releases/latest).
 <li><a href="#s2">2. Instalar y abrir el programa</a><ul><li><a href="#s2a">Actualizar el programa</a></li></ul></li>
 <li><a href="#s3">3. Cuentas</a></li>
 <li><a href="#s4">4. Configuración: carpetas</a></li>
-<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del PC a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
+<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del PC a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
 <li><a href="#s6">6. Consultar: nombres e ID, Registro y Log</a></li>
 <li><a href="#s7">7. Estado y la cola</a></li>
 <li><a href="#s8">8. Dónde se guardan los datos</a></li>
@@ -26,7 +26,7 @@ Versión 2.6. También está en PDF en [Releases](../../releases/latest).
 
 <p>El menú de la izquierda lleva a todas las pantallas. Abajo se ve siempre si está trabajando. Si la ventana es estrecha, el menú pasa arriba. Los colores claros u oscuros son los que tengas elegidos en Windows.</p>
 
-<ul><li><b>Estado</b>: iniciar, detener y ver el avance.</li><li><b>Copiar</b>: Reglas, Solo descargar y Solo subir.</li><li><b>Consultar</b>: Nombres e ID, Registro y Log.</li><li><b>Ajustes</b>: Cuentas y Configuración.</li></ul>
+<ul><li><b>Estado</b>: iniciar, detener y ver el avance.</li><li><b>Copiar</b>: Reglas, Solo descargar y Solo subir.</li><li><b>Consultar</b>: Nombres e ID, Registro y Log. <b>Ajustes</b>: Cuentas y Configuración.</li></ul>
 
 <a id="s1"></a>
 
@@ -153,6 +153,27 @@ Versión 2.6. También está en PDF en [Releases](../../releases/latest).
 
 > [!NOTE]
 > <p>Lo que ya está publicado en la copia no cambia: las opciones solo afectan a lo que se copie a partir de entonces.</p>
+
+<a id="s5j"></a>
+
+### Copiar un grupo con todos sus temas
+
+<p>En <b>Reglas</b>, activa <b>Copiar un grupo con todos sus temas</b>. El programa crea en el destino un tema por cada tema del original, con el mismo nombre, y añade una regla para cada uno: lo que se publique en «Fotos» va a «Fotos».</p>
+
+<ol><li>Marca el grupo original. Solo salen los grupos con los temas activados.</li><li>En <b>Subir a</b>, deja <b>Crear un grupo espejo nuevo</b> o elige un grupo tuyo que ya tenga los temas activados.</li><li>Elige <b>Qué descargar</b> y las opciones, que valen para todos los temas, y pulsa <b>Copiar el grupo</b>.</li><li>Si la sincronización está detenida, ve a <b>Estado</b> y pulsa <b>Iniciar</b>.</li></ol>
+
+<p align="center"><img src="manual/grupoform.png" width="540" alt="Copiar un grupo entero"><br><em>Copiar un grupo entero</em></p>
+
+<p><b>El grupo espejo</b> es un grupo privado de Telegram que se llama como el original, con «(espejo)» detrás; puedes cambiarle el nombre en Telegram. Lo crea una de tus cuentas que suben, Premium si la hay. Las demás cuentas con la sesión iniciada en el programa entran solas y quedan como administradoras. Nadie más puede verlo si no lo invitas.</p>
+
+<p><b>Si eliges un grupo tuyo</b>, la cuenta que sube necesita permiso para crear temas. Si ya hay un tema que se llama igual, se usa ese en vez de crear otro.</p>
+
+<p align="center"><img src="manual/grupo.png" width="594" alt="El grupo, con una regla por tema"><br><em>El grupo, con una regla por tema</em></p>
+
+<ul><li><b>Temas nuevos:</b> con la sincronización en marcha se buscan cada media hora y se añaden solos. Para hacerlo en el momento, pulsa <b>Buscar temas nuevos</b>.</li><li><b>Cuentas nuevas:</b> si más adelante añades otra cuenta al programa, también entra en el grupo espejo como administradora.</li><li><b>Un tema que no quieres:</b> abre la lista de temas y pulsa <b>Quitar</b>. No se vuelve a añadir.</li><li><b>Cambiar las opciones:</b> con <b>Editar todos los temas a la vez</b>, o en un solo tema con su <b>Editar</b>.</li><li><b>Quitar todo</b> deja de copiar el grupo. En Telegram no se borra nada.</li></ul>
+
+> [!NOTE]
+> <p>Lo que ya se hubiera copiado de ese grupo con otra regla no se repite. Si un tema ya tenía su propia regla, se queda como está. Con muchos temas, Telegram puede ir despacio al crearlos; si se corta, sigue por donde iba.</p>
 
 <a id="s5d"></a>
 

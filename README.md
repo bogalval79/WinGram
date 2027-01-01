@@ -5,12 +5,12 @@
 <h1 align="center">WinGram</h1>
 
 <p align="center">
-  Copia archivos entre canales desde tu PC o tu Mac y sube tus carpetas.<br>
-  <strong>Windows 10 y 11</strong> de 64 bits · <strong>Mac</strong> con chip M1 o posterior · en español
+  Copia archivos entre canales desde tu PC con Windows o Linux, o tu Mac, y sube tus carpetas.<br>
+  <strong>Windows 10 y 11</strong> de 64 bits · <strong>Mac</strong> con chip M1 o posterior · <strong>Linux</strong> de 64 bits · en español
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><strong>Descargar la última versión</strong></a> · <a href="MANUAL.md"><strong>Manual para Windows</strong></a> · <a href="MANUAL-MAC.md"><strong>Manual para Mac</strong></a>
+  <a href="../../releases/latest"><strong>Descargar la última versión</strong></a> · <a href="MANUAL.md"><strong>Manual para Windows</strong></a> · <a href="MANUAL-MAC.md"><strong>Manual para Mac</strong></a> · <a href="MANUAL-LINUX.md"><strong>Manual para Linux</strong></a>
 </p>
 
 <p align="center">
@@ -21,11 +21,12 @@
 ## Qué hace
 
 - **Copia entre canales, grupos y temas** usando una o varias cuentas.
+- **Copia un grupo con todos sus temas**, con una regla por tema. Puede crear el grupo espejo por ti.
 - **Solo descargar** a tu equipo, con los textos en archivos `.txt`, o **solo subir** una carpeta, con un tema por subcarpeta si el grupo los admite.
 - **Todo el canal, desde una fecha o en tiempo real**, y las reglas se ponen en cola.
 - **Descripción para cada subcarpeta**, con emojis y enlaces, junto a su imagen.
 - **Estado en directo:** avance, velocidad y registro de lo copiado, para no repetirlo.
-- **Trabaja en segundo plano:** al minimizarlo queda un icono junto al reloj, o en la barra de menús del Mac.
+- **Trabaja en segundo plano:** al minimizarlo queda un icono junto al reloj (en Linux, si el escritorio tiene bandeja) o en la barra de menús del Mac.
 - **Avisa cuando hay versión nueva**, también por Telegram si quieres, y se actualiza con un botón.
 
 ## Instalación en Windows
@@ -42,7 +43,16 @@ Hace falta un Mac con chip M1 o posterior y macOS 13 o posterior. No funciona en
 2. Ábrelo desde Aplicaciones. No está firmado con un certificado de Apple, así que macOS lo bloquea la primera vez: ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente**.
 3. Pon una contraseña y añade tu cuenta con tu propio `api_id` y `api_hash`, igual que en Windows.
 
-Los manuales [para Windows](MANUAL.md) y [para Mac](MANUAL-MAC.md) lo explican todo paso a paso. También están en PDF en Releases.
+## Instalación en Linux
+
+Hace falta un ordenador de 64 bits (x86-64) con escritorio. Probado en Ubuntu 22.04, 24.04 y 26.04, Debian 13 y Fedora 45; debería funcionar en otros parecidos, como Linux Mint. No funciona en Raspberry Pi.
+
+1. Descarga `WinGram-Linux.AppImage` de [Releases](../../releases/latest) y ponlo en una carpeta tuya, por ejemplo `Aplicaciones`.
+2. Dale permiso: clic derecho, **Propiedades**, y activa que se pueda ejecutar como un programa. También vale `chmod +x WinGram-Linux.AppImage` en el Terminal.
+3. Ábrelo con doble clic. Desde entonces sale también en el menú de aplicaciones. Si falta WebKitGTK, que dibuja la ventana, el programa te dice cómo instalarlo.
+4. Pon una contraseña y añade tu cuenta con tu propio `api_id` y `api_hash`, igual que en Windows.
+
+Los manuales [para Windows](MANUAL.md), [para Mac](MANUAL-MAC.md) y [para Linux](MANUAL-LINUX.md) lo explican todo paso a paso. También están en PDF en Releases.
 
 ## Tus datos
 
