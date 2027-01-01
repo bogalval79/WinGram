@@ -2,7 +2,7 @@
 
 # Manual de WinGram
 
-Versión 2.5. También está en PDF en [Releases](../../releases/latest).
+Versión 2.6. También está en PDF en [Releases](../../releases/latest).
 
 <p>WinGram copia, descarga y sube archivos de canales y grupos de Telegram desde un PC con Windows. Es un programa no oficial que usa la API de Telegram; no tiene relación con Telegram.</p>
 
@@ -160,7 +160,15 @@ Versión 2.5. También está en PDF en [Releases](../../releases/latest).
 
 <p>Se pueden marcar varios orígenes a la vez. Guarda los archivos en <code>Descargas\nombre del conjunto</code> y no sube nada. Vigila el espacio del disco.</p>
 
-<p align="center"><img src="manual/descargar.png" width="810" alt="Solo descargar"><br><em>Solo descargar</em></p>
+<p align="center"><img src="manual/descargar.png" width="504" alt="Solo descargar"><br><em>Solo descargar</em></p>
+
+### Guardar los textos
+
+<p>Con <b>Guardar el texto de las publicaciones en archivos .txt</b>, cada texto se guarda en su propio archivo:</p>
+
+<table><tr><th>Publicación</th><th>Dónde queda su texto</th></tr><tr><td>Solo texto</td><td><code>Descargas\Textos\nombre del canal</code>, con la fecha y el principio del mensaje como nombre</td></tr><tr><td>Archivo o foto con texto</td><td>Junto al archivo, con el mismo nombre acabado en <code>.txt</code></td></tr></table>
+
+<ul><li>Si un enlace está escondido detrás de una palabra, la dirección se escribe a continuación, entre paréntesis.</li><li>En las descargas nuevas viene activado. En las que ya tenías, actívalo con <b>Editar</b>: se guardan también los textos anteriores, sin volver a bajar los archivos.</li><li>No se guarda el texto de los vídeos ni de los audios, que el programa no descarga.</li></ul>
 
 <a id="s5e"></a>
 

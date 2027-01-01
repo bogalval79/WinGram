@@ -21,7 +21,7 @@
 ## Qué hace
 
 - **Copia entre canales, grupos y temas** usando una o varias cuentas.
-- **Solo descargar** al PC, o **solo subir** una carpeta, con un tema por subcarpeta si el grupo los admite.
+- **Solo descargar** al PC, con los textos en archivos `.txt`, o **solo subir** una carpeta, con un tema por subcarpeta si el grupo los admite.
 - **Todo el canal, desde una fecha o en tiempo real**, y las reglas se ponen en cola.
 - **Descripción para cada subcarpeta**, con emojis y enlaces, junto a su imagen.
 - **Estado en directo:** avance, velocidad y registro de lo copiado, para no repetirlo.
