@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><strong>Descargar la última versión</strong></a>
+  <a href="../../releases/latest"><strong>Descargar la última versión</strong></a> · <a href="MANUAL.md"><strong>Manual</strong></a>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 2. Ábrelo. No está firmado, así que Windows puede mostrar «Windows protegió su PC»: pulsa **Más información → Ejecutar de todas formas**.
 3. Pon una contraseña y añade tu cuenta con tu propio `api_id` y `api_hash`, que se obtienen en [my.telegram.org](https://my.telegram.org/apps).
 
-En la misma página está el manual en PDF, con todo explicado paso a paso.
+El [manual](MANUAL.md) lo explica todo paso a paso. También está en PDF en Releases.
 
 ## Tus datos
 
