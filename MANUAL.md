@@ -2,7 +2,7 @@
 
 # Manual de WinGram
 
-Versión 2.4. También está en PDF en [Releases](../../releases/latest).
+Versión 2.5. También está en PDF en [Releases](../../releases/latest).
 
 <p>WinGram copia, descarga y sube archivos de canales y grupos de Telegram desde un PC con Windows. Es un programa no oficial que usa la API de Telegram; no tiene relación con Telegram.</p>
 
