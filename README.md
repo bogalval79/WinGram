@@ -5,12 +5,12 @@
 <h1 align="center">WinGram</h1>
 
 <p align="center">
-  Copia archivos entre canales desde tu PC con Windows y sube tus carpetas.<br>
-  <strong>Windows 10 y 11</strong> · 64 bits · sin instalador · en español
+  Copia archivos entre canales desde tu PC o tu Mac y sube tus carpetas.<br>
+  <strong>Windows 10 y 11</strong> de 64 bits · <strong>Mac</strong> con chip M1 o posterior · en español
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><strong>Descargar la última versión</strong></a> · <a href="MANUAL.md"><strong>Manual</strong></a>
+  <a href="../../releases/latest"><strong>Descargar la última versión</strong></a> · <a href="MANUAL.md"><strong>Manual para Windows</strong></a> · <a href="MANUAL-MAC.md"><strong>Manual para Mac</strong></a>
 </p>
 
 <p align="center">
@@ -21,24 +21,32 @@
 ## Qué hace
 
 - **Copia entre canales, grupos y temas** usando una o varias cuentas.
-- **Solo descargar** al PC, con los textos en archivos `.txt`, o **solo subir** una carpeta, con un tema por subcarpeta si el grupo los admite.
+- **Solo descargar** a tu equipo, con los textos en archivos `.txt`, o **solo subir** una carpeta, con un tema por subcarpeta si el grupo los admite.
 - **Todo el canal, desde una fecha o en tiempo real**, y las reglas se ponen en cola.
 - **Descripción para cada subcarpeta**, con emojis y enlaces, junto a su imagen.
 - **Estado en directo:** avance, velocidad y registro de lo copiado, para no repetirlo.
-- **Trabaja en segundo plano:** al minimizarlo queda un icono junto al reloj.
+- **Trabaja en segundo plano:** al minimizarlo queda un icono junto al reloj, o en la barra de menús del Mac.
 - **Avisa cuando hay versión nueva**, también por Telegram si quieres, y se actualiza con un botón.
 
-## Instalación
+## Instalación en Windows
 
 1. Descarga `WinGram.exe` de [Releases](../../releases/latest) y ponlo en una carpeta tuya, por ejemplo `C:\WinGram`. No uses «Archivos de programa»: ahí no podría actualizarse.
 2. Ábrelo. No está firmado, así que Windows puede mostrar «Windows protegió su PC»: pulsa **Más información → Ejecutar de todas formas**.
 3. Pon una contraseña y añade tu cuenta con tu propio `api_id` y `api_hash`, que se obtienen en [my.telegram.org](https://my.telegram.org/apps).
 
-El [manual](MANUAL.md) lo explica todo paso a paso. También está en PDF en Releases.
+## Instalación en Mac
+
+Hace falta un Mac con chip M1 o posterior y macOS 13 o posterior. No funciona en los Mac con procesador Intel.
+
+1. Descarga `WinGram-Mac.dmg` de [Releases](../../releases/latest), ábrelo y arrastra **WinGram para Mac** a **Aplicaciones**.
+2. Ábrelo desde Aplicaciones. No está firmado con un certificado de Apple, así que macOS lo bloquea la primera vez: ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente**.
+3. Pon una contraseña y añade tu cuenta con tu propio `api_id` y `api_hash`, igual que en Windows.
+
+Los manuales [para Windows](MANUAL.md) y [para Mac](MANUAL-MAC.md) lo explican todo paso a paso. También están en PDF en Releases.
 
 ## Tus datos
 
-Las cuentas, las sesiones y el registro se guardan solo en tu PC. WinGram se conecta a Telegram para trabajar y a GitHub para buscar versiones nuevas.
+Las cuentas, las sesiones y el registro se guardan solo en tu equipo. WinGram se conecta a Telegram para trabajar y a GitHub para buscar versiones nuevas.
 
 ## Responsabilidad del usuario
 
@@ -48,4 +56,4 @@ El programa se ofrece **tal cual, sin garantías**. El autor no responde de pér
 
 ---
 
-<sub>Aplicación <strong>no oficial</strong> que usa la API de Telegram. No está relacionada con Telegram ni con Microsoft, ni respaldada por ellas.</sub>
+<sub>Aplicación <strong>no oficial</strong> que usa la API de Telegram. No está relacionada con Telegram, Microsoft ni Apple, ni respaldada por ellas.</sub>
