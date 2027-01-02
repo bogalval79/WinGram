@@ -2,7 +2,7 @@
 
 # Manual de WinGram para Linux
 
-Versión 2.10.
+Versión 2.11.
 
 <p>WinGram copia, descarga y sube archivos de canales y grupos de Telegram desde un ordenador con Linux. Es un programa no oficial que usa la API de Telegram; no tiene relación con Telegram.</p>
 
@@ -13,7 +13,7 @@ Versión 2.10.
 <li><a href="#s2">2. Instalar y abrir el programa</a><ul><li><a href="#s2b">La primera vez: permitir que se abra</a></li><li><a href="#s2c">Si avisa de que falta WebKitGTK</a></li><li><a href="#s2a">Actualizar el programa</a></li></ul></li>
 <li><a href="#s3">3. Cuentas</a></li>
 <li><a href="#s4">4. Configuración: carpetas</a></li>
-<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5u">Copiar un tema a otro grupo</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5n">Cambiar el nombre de un canal, un grupo o un tema</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5k">Agrupar reglas sueltas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del ordenador a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
+<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5u">Copiar un tema a otro grupo</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5n">Cambiar el nombre de un canal, un grupo o un tema</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5k">Agrupar reglas sueltas</a></li><li><a href="#s5v">Exportar e importar reglas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del ordenador a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
 <li><a href="#s6">6. Consultar: nombres e ID, Registro y Log</a></li>
 <li><a href="#s7">7. Estado y la cola</a></li>
 <li><a href="#s8">8. Dónde se guardan los datos</a></li>
@@ -246,6 +246,23 @@ Versión 2.10.
 > [!NOTE]
 > <p>En un grupo hecho así no se crean temas ni se buscan temas nuevos. Para eso está <b>Copiar un grupo con todos sus temas</b>.</p>
 
+<a id="s5v"></a>
+
+### Exportar e importar reglas
+
+<p>Al final de <b>Reglas</b> puedes guardar tus reglas en un archivo, para pasarlas a otro equipo o tener una copia.</p>
+
+<p align="center"><img src="manual-linux/portable.png" width="594" alt="Exportar e importar"><br><em>Exportar e importar</em></p>
+
+<ol><li>En el equipo que tiene las reglas, pulsa <b>Exportar reglas</b>. Elige dónde guardar el archivo <code>reglas-wingram-…json</code>.</li><li>En el otro equipo, añade tus cuentas, inicia sesión y pulsa <b>Leer mis canales</b>.</li><li>En <b>Importar reglas</b>, elige el archivo y pulsa <b>Importar</b>.</li></ol>
+
+<ul><li><b>Entran todas en tiempo real:</b> copian solo lo que se publique desde ese momento, aunque en el otro equipo copiaran todo el canal. Lo puedes cambiar en <b>Editar</b>.</li><li><b>Se conservan</b> el destino, las opciones, los grupos de reglas y los grupos copiados con todos sus temas.</li><li><b>Lo que ya tenías no cambia:</b> si hay una regla con el mismo origen, se queda como está.</li><li><b>Si tus cuentas no están en algún canal</b>, el programa dice en cuáles.</li></ul>
+
+<p>Para que el otro equipo tampoco repita lo ya copiado, pasa también el <a href="#s6r">Registro</a>.</p>
+
+> [!NOTE]
+> <p>El archivo lleva los nombres y los números de tus canales, pero no tus cuentas, tus sesiones ni tu contraseña. Las carpetas de <b>Solo subir</b> no se incluyen. No dejes las mismas reglas en marcha en dos equipos a la vez: cada uno copiaría lo mismo y saldría repetido.</p>
+
 <a id="s5d"></a>
 
 ### Solo descargar
@@ -377,9 +394,18 @@ Versión 2.10.
 
 <p align="center"><img src="manual-linux/idsc.png" width="540" alt="Nombres e ID"><br><em>Nombres e ID</em></p>
 
+<a id="s6r"></a>
+
 ### Registro
 
-<p>Muestra cuánto se ha leído y subido de cada canal, y permite cargar las bases <code>processed_messages.db</code> y <code>cache_mensajes.db</code> de otra instalación.</p>
+<p>Muestra cuánto se ha leído y subido de cada canal. Sirve para no volver a leer los canales ni repetir lo ya subido.</p>
+
+<ul><li><b>Exportar registro</b> guarda los dos archivos, <code>processed_messages.db</code> y <code>cache_mensajes.db</code>, en un zip.</li><li><b>Cargar un registro exportado</b> lee ese zip y añade los dos a la vez. Se suman a lo que ya hay, sin borrar nada.</li><li><b>Cargar los archivos sueltos</b> sirve si los tienes sin comprimir, por ejemplo de otra instalación.</li></ul>
+
+<p>Para exportar o cargar, detén antes la tarea en <b>Estado</b>.</p>
+
+> [!NOTE]
+> <p>El zip lleva los nombres de los archivos y los textos de los mensajes leídos, y las rutas de las carpetas de «Solo subir», pero no tus cuentas. Lo de «Solo descargar» no se da por hecho en el otro equipo, porque allí no están esos archivos. Lo de «Solo subir» solo se reconoce si la carpeta está en la misma ruta.</p>
 
 <p align="center"><img src="manual-linux/registro.png" width="450" alt="Registro"><br><em>Registro</em></p>
 
