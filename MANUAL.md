@@ -2,7 +2,7 @@
 
 # Manual de WinGram
 
-Versión 2.12.4.
+Versión 2.13.1.
 
 <p>WinGram copia, descarga y sube archivos de canales y grupos de Telegram desde un PC con Windows. Es un programa no oficial que usa la API de Telegram; no tiene relación con Telegram.</p>
 
@@ -389,7 +389,15 @@ Versión 2.12.4.
 
 <ul><li><b>Exportar registro</b> guarda los dos archivos, <code>processed_messages.db</code> y <code>cache_mensajes.db</code>, en un zip.</li><li><b>Cargar un registro exportado</b> lee ese zip y añade los dos a la vez. Se suman a lo que ya hay, sin borrar nada.</li><li><b>Cargar los archivos sueltos</b> sirve si los tienes sin comprimir, por ejemplo de otra instalación.</li></ul>
 
-<p>Para exportar o cargar, detén antes la tarea en <b>Estado</b>.</p>
+<p>Para <b>eliminar</b> lo registrado, marca los canales en la lista, elige qué eliminar y pulsa <b>Eliminar seleccionados</b>:</p>
+
+<table><tr><th>Qué eliminar</th><th>Qué pasa después</th></tr><tr><td>Solo lo leído</td><td>El canal se vuelve a leer entero. Lo ya copiado no se repite. Sirve si falta algo que sí está en el canal.</td></tr><tr><td>Lo leído y lo copiado</td><td>Se empieza de cero. Si el canal tiene una regla, <b>lo que ya copiaste se vuelve a publicar</b> en el destino, y lo de «Solo descargar» se vuelve a bajar.</td></tr></table>
+
+<p>No se borra nada de Telegram ni del disco. No se puede deshacer, así que exporta antes el registro si tienes dudas: al cargarlo vuelve todo menos lo de «Solo descargar».</p>
+
+<p>Si otro canal con regla tiene un archivo que se llama igual que uno de los eliminados, también puede copiarse: hasta ahora se saltaba por el nombre.</p>
+
+<p>Para exportar, cargar o eliminar, detén antes la tarea en <b>Estado</b>.</p>
 
 > [!NOTE]
 > <p>El zip lleva los nombres de los archivos y los textos de los mensajes leídos, y las rutas de las carpetas de «Solo subir», pero no tus cuentas. Lo de «Solo descargar» no se da por hecho en el otro equipo, porque allí no están esos archivos. Lo de «Solo subir» solo se reconoce si la carpeta está en la misma ruta.</p>
