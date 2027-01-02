@@ -23,6 +23,8 @@
 - **Copia entre canales, grupos y temas** usando una o varias cuentas.
 - **Copia un grupo con todos sus temas**, con una regla por tema. Puede crear el grupo espejo por ti.
 - **Agrupa reglas sueltas** en una sola línea, para tener la lista ordenada.
+- **Cada tema, a su sitio**: al copiar un tema a otro grupo, va al que se llama igual o se crea.
+- **Cambia el nombre** de tus canales, grupos y temas sin que las reglas dejen de funcionar.
 - **Solo descargar** a tu equipo, con los textos en archivos `.txt`, o **solo subir** una carpeta, con un tema por subcarpeta si el grupo los admite.
 - **Todo el canal, desde una fecha o en tiempo real**, y las reglas se ponen en cola.
 - **Descripción para cada subcarpeta**, con emojis y enlaces, junto a su imagen.

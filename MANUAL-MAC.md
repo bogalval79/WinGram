@@ -2,7 +2,7 @@
 
 # Manual de WinGram para Mac
 
-Versión 2.8.
+Versión 2.10.
 
 <p>WinGram copia, descarga y sube archivos de canales y grupos de Telegram desde un Mac. Es un programa no oficial que usa la API de Telegram; no tiene relación con Telegram.</p>
 
@@ -13,7 +13,7 @@ Versión 2.8.
 <li><a href="#s2">2. Instalar y abrir el programa</a><ul><li><a href="#s2b">La primera vez: permitir que se abra</a></li><li><a href="#s2c">Permisos de las carpetas</a></li><li><a href="#s2a">Actualizar el programa</a></li></ul></li>
 <li><a href="#s3">3. Cuentas</a></li>
 <li><a href="#s4">4. Configuración: carpetas</a></li>
-<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5k">Agrupar reglas sueltas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del Mac a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
+<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5u">Copiar un tema a otro grupo</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5n">Cambiar el nombre de un canal, un grupo o un tema</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5k">Agrupar reglas sueltas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del Mac a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
 <li><a href="#s6">6. Consultar: nombres e ID, Registro y Log</a></li>
 <li><a href="#s7">7. Estado y la cola</a></li>
 <li><a href="#s8">8. Dónde se guardan los datos</a></li>
@@ -85,7 +85,7 @@ Versión 2.8.
 
 <p align="center"><img src="manual-mac/cuentas.png" width="414" alt="Cuentas"><br><em>Cuentas</em></p>
 
-<p>Con varias cuentas el trabajo se reparte. Cada una tiene que estar en los canales de los que descarga y poder publicar en los canales a los que sube. Si alguna cuenta de subida que está en el destino es Premium, solo suben las Premium.</p>
+<p>Con varias cuentas el trabajo se reparte, también la primera lectura de un canal largo, que es lo que más hace esperar Telegram. Cada una tiene que estar en los canales de los que descarga y poder publicar en los canales a los que sube. Si alguna cuenta de subida que está en el destino es Premium, solo suben las Premium.</p>
 
 > [!NOTE]
 > <p><b>Si también usas WinGram en Windows</b>, inicia sesión de nuevo en el Mac. No copies las sesiones de un equipo a otro: Telegram puede cerrarlas si se usan en los dos a la vez.</p>
@@ -135,7 +135,24 @@ Versión 2.8.
 
 <p>Se conservan el texto y su formato; lo que no quepa junto al archivo va en un mensaje detrás. <b>Quitar</b> elimina la regla sin borrar archivos. Si creas una regla con una sincronización en marcha, queda <b>En cola</b> (ver el apartado 7).</p>
 
+<p>Los mensajes de solo texto con un enlace, por ejemplo de YouTube, llegan con su <b>vista previa</b>: el título y la imagen, si Telegram los tiene. Los publicados antes de la versión 2.10 se quedan como están.</p>
+
 <p align="center"><img src="manual-mac/reglas.png" width="560" alt="Reglas"><br><em>Reglas</em></p>
+
+<a id="s5u"></a>
+
+### Copiar un tema a otro grupo
+
+<p>Si marcas un <b>tema</b> y en <b>Subir a</b> eliges un <b>grupo con temas</b>, el programa busca en ese grupo el tema que se llama igual. Si no está, lo crea con el mismo nombre, color e icono. Puedes marcar varios temas a la vez: cada uno va al suyo.</p>
+
+<p align="center"><img src="manual-mac/temaform.png" width="558" alt="Copiar tres temas a otro grupo"><br><em>Copiar tres temas a otro grupo</em></p>
+
+<table><tr><th>Qué marcas</th><th>Qué eliges en «Subir a»</th><th>Dónde se publica</th></tr><tr><td>Un tema</td><td>El grupo entero</td><td>En el tema que se llama igual; si no está, se crea.</td></tr><tr><td>Un tema</td><td>Un tema del grupo, también «General»</td><td>En el tema que has elegido.</td></tr><tr><td>Un canal o un grupo entero</td><td>El grupo entero</td><td>En «General». Para separar sus temas, usa <a href="#s5j">Copiar un grupo con todos sus temas</a>.</td></tr></table>
+
+<p>La cuenta que sube necesita permiso para crear temas. Si no se puede crear, la regla lo dice y <b>no copia nada</b> hasta tener su tema: se vuelve a probar sola cada media hora, o al momento con <b>Reintentar</b>.</p>
+
+> [!NOTE]
+> <p>Las reglas hechas con una versión anterior, que copiaban un tema a «General», también pasan a su tema. Solo afecta a lo que se copie desde entonces: lo que ya está en «General» se queda ahí y no se repite.</p>
 
 <a id="s5b"></a>
 
@@ -167,6 +184,21 @@ Versión 2.8.
 
 > [!NOTE]
 > <p>Lo que ya está publicado en la copia no cambia: las opciones solo afectan a lo que se copie a partir de entonces.</p>
+
+<a id="s5n"></a>
+
+### Cambiar el nombre de un canal, un grupo o un tema
+
+<p>Al final de <b>Editar</b> están los nombres del destino. Escribe otro y pulsa <b>Cambiar nombre</b>: se cambia en Telegram, para todos.</p>
+
+<p align="center"><img src="manual-mac/nombre.png" width="594" alt="Cambiar el nombre del tema o del grupo"><br><em>Cambiar el nombre del tema o del grupo</em></p>
+
+<table><tr><th>Qué quieres cambiar</th><th>Dónde está</th></tr><tr><td>El canal o grupo de una regla suelta</td><td>En <b>Editar</b>, en esa regla.</td></tr><tr><td>Un tema suelto</td><td>En <b>Editar</b>, en la regla que copia a ese tema. Si está en un grupo de reglas, abre antes su lista.</td></tr><tr><td>Un grupo copiado con todos sus temas</td><td>En <b>Editar todos los temas a la vez</b>.</td></tr></table>
+
+<p><b>Las reglas siguen funcionando</b>, también si cambias el nombre en Telegram o si lo cambia el dueño del canal original: el programa los reconoce por su número, no por su nombre. Para ver aquí un nombre cambiado en Telegram, pulsa <b>Actualizar lista de canales</b>.</p>
+
+> [!NOTE]
+> <p>Para cambiar un canal o un grupo hace falta la cuenta que lo creó, o una administradora que pueda cambiar su información. Para un tema, la que lo creó o una que pueda gestionar los temas.</p>
 
 <a id="s5j"></a>
 
@@ -383,4 +415,4 @@ Versión 2.8.
 
 ## 9. Problemas frecuentes
 
-<table><tr><th>Qué ves</th><th>Qué significa</th></tr><tr><td>FLOOD_WAIT (26)</td><td>Telegram pide esperar esos segundos. El programa sigue solo.</td></tr><tr><td>-503: Timeout</td><td>Fallo del servidor de Telegram. Se reintenta solo.</td></tr><tr><td>«hay una tarea en marcha»</td><td>Ese cambio pide pulsar antes <b>Detener</b> en Estado.</td></tr><tr><td>He olvidado la contraseña</td><td>Cierra el programa, borra el archivo <code>password</code> y ábrelo: pedirá una nueva.</td></tr><tr><td>Un canal no sale en la lista, o sale repetido</td><td>La cuenta tiene que estar dentro. Pulsa <b>Actualizar lista de canales</b>.</td></tr><tr><td>Solo se copian las imágenes, no los textos</td><td>En <b>Editar</b>, activa <b>Copiar también los mensajes de solo texto</b>.</td></tr><tr><td>Los enlaces siguen en base64</td><td>En <b>Editar</b>, activa <b>Mostrar legibles los enlaces escritos en base64</b>. Vale para lo que se copie desde entonces.</td></tr><tr><td>Una carpeta recién copiada no se sube</td><td>Espera a que lleve un minuto sin cambios. Se sube en la siguiente revisión, cada pocos minutos.</td></tr><tr><td>«sin subir por estar vacíos (0 bytes)»</td><td>Telegram no admite archivos vacíos. El Log dice cuáles son. No se borran del disco.</td></tr><tr><td>En el canal salen emojis normales y no los del paquete</td><td>La cuenta que sube no es Premium.</td></tr><tr><td>Un archivo aparece en trozos .001, .002…</td><td>Pasaba del máximo de Telegram. Ver <b>Archivos grandes</b>, en el apartado 5.</td></tr><tr><td>He cerrado la pestaña del navegador</td><td>WinGram sigue trabajando. Ábrelo otra vez y vuelve a salir la página.</td></tr><tr><td>«No se puede abrir la carpeta», o no sale su contenido</td><td>Falta el permiso de macOS. Ver <b>Permisos de las carpetas</b>, en el apartado 2.</td></tr><tr><td>Hago doble clic y no pasa nada</td><td>Espera unos segundos y abre en el navegador <code>http://127.0.0.1:8745</code>.</td></tr><tr><td>He cambiado el programa y sigue igual</td><td>La versión anterior sigue abierta. Pulsa <b>Cerrar programa</b> y vuelve a abrirlo.</td></tr></table>
+<table><tr><th>Qué ves</th><th>Qué significa</th></tr><tr><td>FLOOD_WAIT (26)</td><td>Telegram pide esperar esos segundos. El programa sigue solo. Si sale mucho al leer un canal largo, añade otra cuenta de descarga que esté en él: se reparten la lectura.</td></tr><tr><td>-503: Timeout</td><td>Fallo del servidor de Telegram. Se reintenta solo.</td></tr><tr><td>«hay una tarea en marcha»</td><td>Ese cambio pide pulsar antes <b>Detener</b> en Estado.</td></tr><tr><td>He olvidado la contraseña</td><td>Cierra el programa, borra el archivo <code>password</code> y ábrelo: pedirá una nueva.</td></tr><tr><td>Un canal no sale en la lista, o sale repetido</td><td>La cuenta tiene que estar dentro. Pulsa <b>Actualizar lista de canales</b>.</td></tr><tr><td>Solo se copian las imágenes, no los textos</td><td>En <b>Editar</b>, activa <b>Copiar también los mensajes de solo texto</b>.</td></tr><tr><td>Los enlaces siguen en base64</td><td>En <b>Editar</b>, activa <b>Mostrar legibles los enlaces escritos en base64</b>. Vale para lo que se copie desde entonces.</td></tr><tr><td>Una carpeta recién copiada no se sube</td><td>Espera a que lleve un minuto sin cambios. Se sube en la siguiente revisión, cada pocos minutos.</td></tr><tr><td>«sin subir por estar vacíos (0 bytes)»</td><td>Telegram no admite archivos vacíos. El Log dice cuáles son. No se borran del disco.</td></tr><tr><td>En el canal salen emojis normales y no los del paquete</td><td>La cuenta que sube no es Premium.</td></tr><tr><td>Un archivo aparece en trozos .001, .002…</td><td>Pasaba del máximo de Telegram. Ver <b>Archivos grandes</b>, en el apartado 5.</td></tr><tr><td>He cerrado la pestaña del navegador</td><td>WinGram sigue trabajando. Ábrelo otra vez y vuelve a salir la página.</td></tr><tr><td>«No se puede abrir la carpeta», o no sale su contenido</td><td>Falta el permiso de macOS. Ver <b>Permisos de las carpetas</b>, en el apartado 2.</td></tr><tr><td>Hago doble clic y no pasa nada</td><td>Espera unos segundos y abre en el navegador <code>http://127.0.0.1:8745</code>.</td></tr><tr><td>He cambiado el programa y sigue igual</td><td>La versión anterior sigue abierta. Pulsa <b>Cerrar programa</b> y vuelve a abrirlo.</td></tr></table>
