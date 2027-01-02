@@ -2,7 +2,7 @@
 
 # Manual de WinGram para Linux
 
-Versión 2.11.
+Versión 2.12.4.
 
 <p>WinGram copia, descarga y sube archivos de canales y grupos de Telegram desde un ordenador con Linux. Es un programa no oficial que usa la API de Telegram; no tiene relación con Telegram.</p>
 
@@ -13,7 +13,7 @@ Versión 2.11.
 <li><a href="#s2">2. Instalar y abrir el programa</a><ul><li><a href="#s2b">La primera vez: permitir que se abra</a></li><li><a href="#s2c">Si avisa de que falta WebKitGTK</a></li><li><a href="#s2a">Actualizar el programa</a></li></ul></li>
 <li><a href="#s3">3. Cuentas</a></li>
 <li><a href="#s4">4. Configuración: carpetas</a></li>
-<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5u">Copiar un tema a otro grupo</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5n">Cambiar el nombre de un canal, un grupo o un tema</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5k">Agrupar reglas sueltas</a></li><li><a href="#s5v">Exportar e importar reglas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del ordenador a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
+<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5w">Copiar sin descargar ni subir</a></li><li><a href="#s5u">Copiar un tema a otro grupo</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5n">Cambiar el nombre de un canal, un grupo o un tema</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5k">Agrupar reglas sueltas</a></li><li><a href="#s5v">Exportar e importar reglas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del ordenador a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
 <li><a href="#s6">6. Consultar: nombres e ID, Registro y Log</a></li>
 <li><a href="#s7">7. Estado y la cola</a></li>
 <li><a href="#s8">8. Dónde se guardan los datos</a></li>
@@ -138,7 +138,7 @@ Versión 2.11.
 
 <table><tr><th>Qué descargar</th><th>Qué hace</th></tr><tr><td>Todo el canal</td><td>Desde que se creó. En canales grandes tarda mucho.</td></tr><tr><td>Desde una fecha</td><td>Solo lo publicado a partir de ese día. El campo de la fecha aparece al elegir esta opción.</td></tr><tr><td>Tiempo real</td><td>Solo lo que se publique desde que creas la regla. Se revisa cada minuto.</td></tr></table>
 
-<table><tr><th>Opción</th><th>Qué hace</th></tr><tr><td>No copiar las fotos</td><td>Copia los archivos y se salta las fotos.</td></tr><tr><td>Quitar los enlaces del texto</td><td>Quita los enlaces que se leen a simple vista. Los que estaban en base64 se conservan si activas la opción siguiente.</td></tr><tr><td>Mostrar legibles los enlaces escritos en base64</td><td>Cambia los textos en base64, como <code>aHR0cHM6Ly9…</code>, por el enlace normal.</td></tr><tr><td>Copiar también los mensajes de solo texto</td><td>Copia los mensajes que no llevan foto ni archivo. En un grupo, eso incluye las conversaciones.</td></tr></table>
+<table><tr><th>Opción</th><th>Qué hace</th></tr><tr><td>No copiar las fotos</td><td>Copia los archivos y se salta las fotos.</td></tr><tr><td>Quitar los enlaces del texto</td><td>Quita los enlaces que se leen a simple vista. Los que estaban en base64 se conservan si activas la opción siguiente.</td></tr><tr><td>Mostrar legibles los enlaces escritos en base64</td><td>Cambia los textos en base64, como <code>aHR0cHM6Ly9…</code>, por el enlace normal.</td></tr><tr><td>Copiar también los mensajes de solo texto</td><td>Copia los mensajes que no llevan foto ni archivo. En un grupo, eso incluye las conversaciones.</td></tr><tr><td>Copiar dentro de Telegram, sin descargar ni subir</td><td>El archivo pasa de un sitio a otro sin llegar a tu PC. Se explica más adelante.</td></tr></table>
 
 > [!NOTE]
 > <p>Se copian <b>fotos y documentos</b> (comprimidos, PDF…) y, si activas su opción, <b>mensajes de solo texto</b>. Los vídeos, audios, stickers y animaciones que Telegram muestra como tales <b>no se copian</b>, ni tampoco su texto.</p>
@@ -148,6 +148,17 @@ Versión 2.11.
 <p>Los mensajes de solo texto con un enlace, por ejemplo de YouTube, llegan con su <b>vista previa</b>: el título y la imagen, si Telegram los tiene. Los publicados antes de la versión 2.10 se quedan como están.</p>
 
 <p align="center"><img src="manual-linux/reglas.png" width="560" alt="Reglas"><br><em>Reglas</em></p>
+
+<a id="s5w"></a>
+
+### Copiar sin descargar ni subir
+
+<p>Con <b>Copiar dentro de Telegram, sin descargar ni subir</b>, el archivo pasa de un canal a otro, o a un tema de un grupo, sin llegar a tu PC. No gasta tu conexión ni tu disco, y tarda lo mismo sea cual sea su tamaño. Es lo mejor para mover lo de un canal tuyo. Viene activada en las reglas nuevas y, al actualizar, también en las que ya tenías. Se quita en <b>Editar</b>. Con ella, el programa siempre intenta primero la copia dentro de Telegram.</p>
+
+<ul><li>Necesita <b>una cuenta que suba</b> («Descarga y sube» o «Solo sube») y que esté en los dos sitios y pueda publicar en el destino.</li><li>No aparece «Reenviado de», y las demás opciones de la regla se siguen aplicando.</li><li>Si el canal de origen no permite copiar su contenido, o ninguna cuenta está en los dos sitios, <b>se descarga y se sube como siempre</b>. El Log lo dice.</li><li>Lo ya copiado no se repite.</li></ul>
+
+> [!NOTE]
+> <p>Si hay miles de mensajes, Telegram puede pedir pausas entre ellos. El programa espera y sigue solo.</p>
 
 <a id="s5u"></a>
 

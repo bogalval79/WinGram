@@ -24,6 +24,7 @@
 - **Copia un grupo con todos sus temas**, con una regla por tema. Puede crear el grupo espejo por ti.
 - **Agrupa reglas sueltas** en una sola línea, para tener la lista ordenada.
 - **Cada tema, a su sitio**: al copiar un tema a otro grupo, va al que se llama igual o se crea.
+- **Copia dentro de Telegram**, sin descargar ni subir, cuando el canal lo permite.
 - **Exporta e importa** tus reglas y el registro de lo ya copiado, para pasarlos a otro equipo.
 - **Cambia el nombre** de tus canales, grupos y temas sin que las reglas dejen de funcionar.
 - **Solo descargar** a tu equipo, con los textos en archivos `.txt`, o **solo subir** una carpeta, con un tema por subcarpeta si el grupo los admite.
