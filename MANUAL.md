@@ -2,7 +2,7 @@
 
 # Manual de WinGram
 
-Versión 2.7. También está en PDF en [Releases](../../releases/latest).
+Versión 2.8.
 
 <p>WinGram copia, descarga y sube archivos de canales y grupos de Telegram desde un PC con Windows. Es un programa no oficial que usa la API de Telegram; no tiene relación con Telegram.</p>
 
@@ -13,7 +13,7 @@ Versión 2.7. También está en PDF en [Releases](../../releases/latest).
 <li><a href="#s2">2. Instalar y abrir el programa</a><ul><li><a href="#s2a">Actualizar el programa</a></li></ul></li>
 <li><a href="#s3">3. Cuentas</a></li>
 <li><a href="#s4">4. Configuración: carpetas</a></li>
-<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del PC a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
+<li><a href="#s5">5. Copiar</a><ul><li><a href="#s5a">Reglas: copiar de un canal a otro</a></li><li><a href="#s5b">Buscar un canal en las listas</a></li><li><a href="#s5c">Enlaces en base64</a></li><li><a href="#s5j">Copiar un grupo con todos sus temas</a></li><li><a href="#s5k">Agrupar reglas sueltas</a></li><li><a href="#s5d">Solo descargar</a></li><li><a href="#s5e">Solo subir: una carpeta del PC a un canal</a></li><li><a href="#s5t">Un tema por cada subcarpeta</a></li><li><a href="#s5f">Descripción para cada subcarpeta</a></li><li><a href="#s5g">Emojis de Telegram</a></li><li><a href="#s5i">Editar una carpeta, dejarla vigilada o quitarla</a></li><li><a href="#s5h">Archivos grandes</a></li></ul></li>
 <li><a href="#s6">6. Consultar: nombres e ID, Registro y Log</a></li>
 <li><a href="#s7">7. Estado y la cola</a></li>
 <li><a href="#s8">8. Dónde se guardan los datos</a></li>
@@ -174,6 +174,21 @@ Versión 2.7. También está en PDF en [Releases](../../releases/latest).
 
 > [!NOTE]
 > <p>Lo que ya se hubiera copiado de ese grupo con otra regla no se repite. Si un tema ya tenía su propia regla, se queda como está. Con muchos temas, Telegram puede ir despacio al crearlos; si se corta, sigue por donde iba.</p>
+
+<a id="s5k"></a>
+
+### Agrupar reglas sueltas
+
+<p>Si ya tenías varias reglas sueltas, por ejemplo de los temas de un mismo grupo, puedes juntarlas en una sola línea. Solo cambia cómo se ven: cada una sigue copiando del mismo sitio y al mismo sitio que antes.</p>
+
+<ol><li>En <b>Reglas</b>, pulsa <b>Agrupar reglas</b>. Sale cuando hay al menos dos reglas sueltas.</li><li>Marca las que quieras juntar. Si varias son del mismo grupo, hay un botón que las marca todas.</li><li>Pulsa <b>Agrupar</b>.</li></ol>
+
+<p align="center"><img src="manual/agrupadas.png" width="594" alt="Tres reglas agrupadas"><br><em>Tres reglas agrupadas</em></p>
+
+<ul><li><b>Añadir otra regla:</b> pulsa de nuevo <b>Agrupar reglas</b>, márcala y elige el grupo en <b>Meterlas en</b>.</li><li><b>Cambiar las opciones:</b> usa <b>Editar todas las reglas a la vez</b>, o abre la lista y edita solo una.</li><li><b>Deshacer el grupo:</b> <b>Desagrupar</b> deja las reglas sueltas otra vez. <b>Quitar todo</b>, en cambio, borra las reglas; lo ya copiado no se borra.</li></ul>
+
+> [!NOTE]
+> <p>En un grupo hecho así no se crean temas ni se buscan temas nuevos. Para eso está <b>Copiar un grupo con todos sus temas</b>.</p>
 
 <a id="s5d"></a>
 

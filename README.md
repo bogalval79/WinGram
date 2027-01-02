@@ -22,6 +22,7 @@
 
 - **Copia entre canales, grupos y temas** usando una o varias cuentas.
 - **Copia un grupo con todos sus temas**, con una regla por tema. Puede crear el grupo espejo por ti.
+- **Agrupa reglas sueltas** en una sola línea, para tener la lista ordenada.
 - **Solo descargar** a tu equipo, con los textos en archivos `.txt`, o **solo subir** una carpeta, con un tema por subcarpeta si el grupo los admite.
 - **Todo el canal, desde una fecha o en tiempo real**, y las reglas se ponen en cola.
 - **Descripción para cada subcarpeta**, con emojis y enlaces, junto a su imagen.
@@ -52,7 +53,7 @@ Hace falta un ordenador de 64 bits (x86-64) con escritorio. Probado en Ubuntu 22
 3. Ábrelo con doble clic. Desde entonces sale también en el menú de aplicaciones. Si falta WebKitGTK, que dibuja la ventana, el programa te dice cómo instalarlo.
 4. Pon una contraseña y añade tu cuenta con tu propio `api_id` y `api_hash`, igual que en Windows.
 
-Los manuales [para Windows](MANUAL.md), [para Mac](MANUAL-MAC.md) y [para Linux](MANUAL-LINUX.md) lo explican todo paso a paso. También están en PDF en Releases.
+Los manuales [para Windows](MANUAL.md), [para Mac](MANUAL-MAC.md) y [para Linux](MANUAL-LINUX.md) lo explican todo paso a paso.
 
 ## Tus datos
 
